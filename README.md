@@ -1,5 +1,5 @@
 # 🌀 Blender-Live
-![Banner](banner.png)
+![Banner](banner.jpg)
 
 ### Real-time phone camera streaming inside Blender  
 Created by **Vincent Ilagan** • 2025 Edition
